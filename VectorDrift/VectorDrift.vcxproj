@@ -140,6 +140,7 @@
     <ClCompile Include="World.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <None Include=".gitignore" />
     <None Include="balance.json" />
   </ItemGroup>
   <ItemGroup>

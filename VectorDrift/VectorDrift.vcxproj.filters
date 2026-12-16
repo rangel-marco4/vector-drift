@@ -45,6 +45,7 @@
     <None Include="balance.json">
       <Filter>config</Filter>
     </None>
+    <None Include=".gitignore" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp">
